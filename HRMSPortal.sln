@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SharedService", "SharedService\SharedService.csproj", "{E6E063DD-0532-4664-9737-6B3A202706E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HRMS.Entities", "HRMS.Entities\HRMS.Entities.csproj", "{B934C7D8-2F24-4667-BE17-7E34DF1415C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6E063DD-0532-4664-9737-6B3A202706E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6E063DD-0532-4664-9737-6B3A202706E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6E063DD-0532-4664-9737-6B3A202706E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6E063DD-0532-4664-9737-6B3A202706E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B934C7D8-2F24-4667-BE17-7E34DF1415C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B934C7D8-2F24-4667-BE17-7E34DF1415C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B934C7D8-2F24-4667-BE17-7E34DF1415C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B934C7D8-2F24-4667-BE17-7E34DF1415C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {93DE3F54-A5C9-458F-98B9-D03E0379EA9C}
+	EndGlobalSection
+EndGlobal
