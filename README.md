@@ -108,4 +108,4 @@ _Screenshots coming soon._ Add images to `docs/screenshots/` and link them here,
 
 **Raju Dilip Vishwakarma**
 Website: [rajuvishwakarma.com](https://rajuvishwakarma.com)
-Email: [info@distinctinfoedge.com](mailto:info@distinctinfoedge.com)
+Email: [vraju9896@gmail.com](mailto:vraju9896@gmail.com)
